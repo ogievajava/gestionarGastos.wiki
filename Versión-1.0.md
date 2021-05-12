@@ -7,7 +7,7 @@ Se van a crear Las Clases Init, User, Controller, UserCreation, Expenses, login.
 * Clase Controller gestión de programa;
 * Clase User Atributos de Usuario (Nombre, password, email,);
 * Clase UserCreation vamos a pedir los datos por consola al usuario;
-
+* Class Expense crear objeto de gastos con atributos;
 
 
 ![Diagrama V0.1](https://drive.google.com/file/d/1bKEQFxOOeDaBEpVOQ1iNgEyXJSV1RME-/view?usp=sharing)
