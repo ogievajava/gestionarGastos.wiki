@@ -10,3 +10,6 @@ Clase User - se crea el objeto usuario con sus atributos: name, age, password, e
 Clase UserCreation vamos a pedir los datos por consola al usuario;
 Clase Login - ¿?
 
+Clase Expense - crea el objeto expense con atributos: name, quantity; date; description;
+Clase Expenses - Crearemos un Array de objetos Expense, Parquing de "Expenses"
+
