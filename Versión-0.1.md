@@ -10,8 +10,7 @@ Clases con sus métodos: Init, Controller, Menu, User, UserCreation, Login.
 * Clase Controller - methodo de controller para convalidar el usuario;
 * Clase User - se crea el objeto usuario con sus atributos: name, age, password, email, userName;
 * Clase UserCreation vamos a pedir los datos por consola al usuario;
-
-* Clase Login: Scan or read user name and password. Consult Arraylist if userColeName y userConsolePassword if "avaliable" or "Not avaliable" in the database (Arraylist) with "while" or "bucle". If avaliable, UserName and Password will be sent to Class UserCreation for processing opening of new account. If "Not avaliable" userName and Password will be sent to Class UserAccount for further processing.
+* Clase Login: Escanee o lea el nombre de usuario y la contraseña. Consulte Arraylist si userColeName y userConsolePassword es "disponible" o "No disponible"  con "while" o "bucle". Si NO están disponibles, el nombre de usuario y la contraseña se enviarán a Class UserCreation para procesar la apertura de una nueva cuenta. Si estan "disponible", el nombre de usuario y la contraseña se enviarán a Class UserAccount para su posterior procesamiento.
 
 
 
