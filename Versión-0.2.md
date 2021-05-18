@@ -12,4 +12,5 @@ Clase Login - ¿?
 
 Clase Expense - crea el objeto expense con atributos: name, quantity; date; description;
 Clase Expenses - Crearemos un Array de objetos Expense, Parquing de "Expenses"
+Clase Users -Crearemos un Array de objetos User, Parquing de "User"
 
