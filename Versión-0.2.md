@@ -11,7 +11,7 @@ Estructura de Versión 0.2. En este versión se añade clases:
 Métodos:
 * MenuExpense - crear métodos estáticos: modificar, añadir y suprimir.
 
-También completar y modificar ya los clases/métodos de V 0.1:
+También completar los clases/métodos de V 0.1:
 
 * User;
 * Controller.
