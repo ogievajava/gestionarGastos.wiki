@@ -5,4 +5,4 @@ En Versión 0.3 En esta versión se realiza búsqueda de gasto / usuario a trav�
 Estructura de Versión 0.2. En este versión se añade clases:
 
 *  MyDate - HashMap de Expense // User;
-* Languatge - Traducción de progma en diferentes idiomas, como: catalán, castellano, ruso y frances.
+* Languatge - Traducción de programa en diferentes idiomas, como: catalán, castellano, ruso y francés.
